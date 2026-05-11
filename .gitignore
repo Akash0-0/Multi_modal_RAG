@@ -1,0 +1,43 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+myvenv/
+.venv/
+venv/
+ENV/
+env/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Environment and secrets
+.env
+.env.*
+
+# Generated vector stores and outputs
+dbv1/
+dbv2/
+chunks_export.json
+rag_results.json
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE/editor files
+.vscode/
+*.swp
+*.swo
+
+# Logs
+*.log
+
+# Python distribution/build files
+build/
+dist/
+*.egg-info/
+*.eggs/
+*.whl
